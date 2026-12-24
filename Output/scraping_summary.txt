@@ -1,7 +1,7 @@
 ================================================================================
 SOCKS5-PRIORITIZED PROXY SCRAPING REPORT
 ================================================================================
-Timestamp: 2026-12-23 23:44:54 UTC
+Timestamp: 2026-12-24 06:37:01 UTC
 Total Duration: 1h 1m
 Proxy Types: socks4, socks5, http
 Mode: PRODUCTION (66 sources)
@@ -17,17 +17,17 @@ PERFORMANCE OPTIMIZATIONS ACTIVE
 
 TIMING BREAKDOWN
 --------------------------------------------------
-Source Fetching: 17.0s
-SOCKS5-Prioritized Deduplication: 1.0s
+Source Fetching: 13.5s
+SOCKS5-Prioritized Deduplication: 0.9s
 Proxy Validation: 1h 1m
-File Saving: 0.8s
+File Saving: 0.5s
 Report Generation: 0.0s
 
 PROCESSING RATES
 --------------------------------------------------
-Overall Rate: 528.5 proxies/second
+Overall Rate: 529.6 proxies/second
 Validation Rate: 66.6 proxies/second
-Source Fetching Rate: 3.9 sources/second
+Source Fetching Rate: 4.9 sources/second
 
 PRE-FILTERING RESULTS
 --------------------------------------------------
@@ -46,44 +46,44 @@ HTTP sources used: 30
 
 RAW PROXY STATISTICS
 ----------------------------------------
-HTTP proxies fetched: 846,547
-SOCKS4 proxies fetched: 492,175
-SOCKS5 proxies fetched: 611,446
-Total Raw Proxies: 1,950,168
+HTTP proxies fetched: 851,617
+SOCKS4 proxies fetched: 493,919
+SOCKS5 proxies fetched: 613,763
+Total Raw Proxies: 1,959,299
 
 VALIDATION STATISTICS
 ----------------------------------------
-Proxies Tested: 244,547
-Proxies Passed: 16,640
-Proxies Failed: 227,907
-Timeouts: 184,812
-Success Rate: 6.8%
-Filter Efficiency: 0.9%
+Proxies Tested: 245,292
+Proxies Passed: 12,590
+Proxies Failed: 232,702
+Timeouts: 188,748
+Success Rate: 5.1%
+Filter Efficiency: 0.6%
 
 PERFORMANCE STATISTICS
 ----------------------------------------
-Fastest Response: 0.029s
-Slowest Response: 4.996s
-Average Response: 1.080s
+Fastest Response: 0.035s
+Slowest Response: 5.000s
+Average Response: 1.243s
 
 SOCKS5-PRIORITIZED OUTPUT STATISTICS
 ----------------------------------------
-Final HTTP proxies: 11,505
-Final SOCKS4 proxies: 66
-Final SOCKS5 proxies: 5,069
-Total Valid Proxies: 16,640
+Final HTTP proxies: 7,355
+Final SOCKS4 proxies: 61
+Final SOCKS5 proxies: 5,174
+Total Valid Proxies: 12,590
 Files Created: 8
 
 FILES CREATED
 ----------------------------------------
-jdownloader_proxies_all.jdproxies: 8,622,066 bytes
-jdownloader_proxies_http.jdproxies: 5,958,238 bytes
-jdownloader_proxies_socks4.jdproxies: 34,264 bytes
-jdownloader_proxies_socks5.jdproxies: 2,629,622 bytes
-megabasterd_proxies_all.txt: 323,666 bytes
-megabasterd_proxies_http.txt: 225,594 bytes
-megabasterd_proxies_socks4.txt: 1,246 bytes
-megabasterd_proxies_socks5.txt: 96,824 bytes
+jdownloader_proxies_all.jdproxies: 6,524,265 bytes
+jdownloader_proxies_http.jdproxies: 3,808,263 bytes
+jdownloader_proxies_socks4.jdproxies: 31,680 bytes
+jdownloader_proxies_socks5.jdproxies: 2,684,380 bytes
+megabasterd_proxies_all.txt: 244,971 bytes
+megabasterd_proxies_http.txt: 145,023 bytes
+megabasterd_proxies_socks4.txt: 1,150 bytes
+megabasterd_proxies_socks5.txt: 98,796 bytes
 
 ================================================================================
 SOCKS5-PRIORITIZED WITH PERFORMANCE ENHANCEMENTS
