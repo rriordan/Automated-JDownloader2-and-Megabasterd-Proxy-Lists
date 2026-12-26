@@ -1,7 +1,7 @@
 {
   "scraping_session": {
-    "timestamp": "2026-12-26T06:22:30.352333",
-    "duration_seconds": 3791.78,
+    "timestamp": "2026-12-26T13:46:32.928235",
+    "duration_seconds": 3818.51,
     "proxy_types_requested": [
       "socks4",
       "socks5",
@@ -23,54 +23,54 @@
     }
   },
   "timing_breakdown": {
-    "total_duration": 3791.78,
-    "fetching_duration": 16.46,
-    "deduplication_duration": 0.99,
-    "validation_duration": 3773.44,
-    "saving_duration": 0.85,
+    "total_duration": 3818.51,
+    "fetching_duration": 15.66,
+    "deduplication_duration": 1.07,
+    "validation_duration": 3801.15,
+    "saving_duration": 0.61,
     "reporting_duration": 0.0
   },
   "processing_rates": {
-    "total_proxies_per_second": 521.66,
-    "validation_proxies_per_second": 66.84,
-    "sources_per_second": 4.01
+    "total_proxies_per_second": 518.87,
+    "validation_proxies_per_second": 67.17,
+    "sources_per_second": 4.21
   },
   "source_statistics": {
     "sources_attempted": 66,
     "sources_successful": 56,
     "sources_failed": 10,
     "raw_proxies_by_type": {
-      "socks4": 496326,
-      "socks5": 615464,
-      "http": 866241
+      "socks4": 496135,
+      "socks5": 615894,
+      "http": 869274
     },
-    "total_raw_proxies": 1978031
+    "total_raw_proxies": 1981303
   },
   "pre_filtering_statistics": {
-    "pre_filter_passed": 263908,
-    "pre_filter_rejected": 59,
-    "pre_filter_efficiency": 99.98
+    "pre_filter_passed": 286105,
+    "pre_filter_rejected": 73,
+    "pre_filter_efficiency": 99.97
   },
   "validation_statistics": {
-    "proxies_tested": 252211,
-    "proxies_passed": 18775,
-    "proxies_failed": 233436,
-    "timeouts": 186137,
-    "success_rate_percent": 7.44,
-    "filter_efficiency_percent": 0.95
+    "proxies_tested": 255306,
+    "proxies_passed": 12377,
+    "proxies_failed": 242929,
+    "timeouts": 190278,
+    "success_rate_percent": 4.85,
+    "filter_efficiency_percent": 0.62
   },
   "performance_statistics": {
-    "fastest_response_time": 0.027,
-    "slowest_response_time": 4.993,
-    "average_response_time": 1.181
+    "fastest_response_time": 0.086,
+    "slowest_response_time": 4.999,
+    "average_response_time": 1.479
   },
   "output_statistics": {
     "final_valid_proxies_by_type": {
-      "HTTP": 12859,
-      "SOCKS5": 5850,
-      "SOCKS4": 66
+      "HTTP": 6632,
+      "SOCKS5": 5681,
+      "SOCKS4": 64
     },
-    "total_valid_proxies": 18775,
+    "total_valid_proxies": 12377,
     "files_created": [
       "Output/jdownloader_proxies_all.jdproxies",
       "Output/jdownloader_proxies_http.jdproxies",
